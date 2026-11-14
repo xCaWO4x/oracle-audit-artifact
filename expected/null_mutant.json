@@ -1,0 +1,55 @@
+{
+ "public": {
+  "tasks": 649,
+  "evaluable_tasks": 646,
+  "null_mutant_killed": 645,
+  "null_mutant_survives": 1,
+  "assertions": 3496,
+  "assertions_true_at_seed": 212,
+  "tasks_with_assertion_true_at_seed": 117,
+  "tasks_with_positive_assertion_true_at_seed": 101,
+  "positive_assertions_true_at_seed": 167,
+  "tasks_with_negative_guard": 107,
+  "tasks_with_lower_bound_assertion": 54
+ },
+ "approved": {
+  "tasks": 475,
+  "evaluable_tasks": 475,
+  "null_mutant_killed": 475,
+  "null_mutant_survives": 0,
+  "assertions": 2366,
+  "assertions_true_at_seed": 137,
+  "tasks_with_assertion_true_at_seed": 75,
+  "tasks_with_positive_assertion_true_at_seed": 63,
+  "positive_assertions_true_at_seed": 105,
+  "tasks_with_negative_guard": 74,
+  "tasks_with_lower_bound_assertion": 33
+ },
+ "assertion_census": {
+  "count_equals_positive": 2776,
+  "count_equals_zero": 181,
+  "value_equals": 389,
+  "greater_than": 143,
+  "contains": 6,
+  "less_than": 1
+ },
+ "assertions_true_at_seed_by_kind": {
+  "count_equals_positive": 128,
+  "count_equals_zero": 45,
+  "value_equals": 15,
+  "greater_than": 24,
+  "contains": 0,
+  "less_than": 0
+ },
+ "seed_check_errors": 4,
+ "zero_tool_attempts": {
+  "attempts": 495,
+  "tasks": 251,
+  "passes": 1,
+  "passing_tasks": [
+   "a40b1f4e"
+  ],
+  "approved_attempts": 368,
+  "approved_passes": 0
+ }
+}

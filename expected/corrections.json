@@ -1,0 +1,416 @@
+{
+ "models": [
+  "qwen3-4b-thinking",
+  "qwen3-30b-a3b-thinking",
+  "qwen3.5-4b-thinking",
+  "qwen3.5-35b-a3b-thinking",
+  "qwen3.5-122b-a10b-thinking",
+  "gpt-oss-120b-high",
+  "gpt-6.1-sol-high",
+  "gpt-6.1-terra-high",
+  "gpt-6-luna-high",
+  "gemini-4-argon-medium"
+ ],
+ "category_tasks": {
+  "screening_hold": 62,
+  "review_confirmed": 14,
+  "review_precautionary": 68,
+  "review_not_stated": 30
+ },
+ "numeric_regrade": {
+  "tasks": 19,
+  "attempts": 190,
+  "transitions": {
+   "FAIL->FAIL": 154,
+   "FAIL->PASS": 36
+  },
+  "fail_to_pass_by_model": {
+   "qwen3-4b-thinking": 2,
+   "qwen3-30b-a3b-thinking": 2,
+   "qwen3.5-4b-thinking": 2,
+   "qwen3.5-35b-a3b-thinking": 4,
+   "qwen3.5-122b-a10b-thinking": 3,
+   "gpt-oss-120b-high": 6,
+   "gemini-4-argon-medium": 9,
+   "gpt-6.1-sol-high": 3,
+   "gpt-6.1-terra-high": 1,
+   "gpt-6-luna-high": 4
+  },
+  "tasks_with_coerced_assertion": 19,
+  "verdict_changes_outside_the_19": 0
+ },
+ "aggregation_regrade": {
+  "tasks": 34,
+  "transitions_upstream_to_full": {
+   "FAIL->FAIL": 293,
+   "PASS->FAIL": 3,
+   "PASS->PASS": 33
+  }
+ },
+ "decomposition_original": {
+  "qwen3-4b-thinking": {
+   "approved_rate": 0.06526315789473684,
+   "public_rate": 0.05084745762711865,
+   "delta": 0.014415700267618195,
+   "parts": {
+    "screening_hold": 0.0062346930500364935,
+    "review_confirmed": 0.0014078339145243695,
+    "review_precautionary": 0.0037563863433622575,
+    "review_not_stated": 0.0030167869596950773
+   },
+   "category_passes": {
+    "screening_hold": 0,
+    "review_confirmed": 0,
+    "review_precautionary": 2,
+    "review_not_stated": 0
+   }
+  },
+  "qwen3-30b-a3b-thinking": {
+   "approved_rate": 0.12842105263157894,
+   "public_rate": 0.0970724191063174,
+   "delta": 0.03134863352526153,
+   "parts": {
+    "screening_hold": 0.010727434920120021,
+    "review_confirmed": 0.002770253831806017,
+    "review_precautionary": 0.011914686562322599,
+    "review_not_stated": 0.005936258211012894
+   },
+   "category_passes": {
+    "screening_hold": 1,
+    "review_confirmed": 0,
+    "review_precautionary": 1,
+    "review_not_stated": 0
+   }
+  },
+  "qwen3.5-4b-thinking": {
+   "approved_rate": 0.22526315789473683,
+   "public_rate": 0.17257318952234207,
+   "delta": 0.05268996837239476,
+   "parts": {
+    "screening_hold": 0.01689725083123834,
+    "review_confirmed": 0.004859297704971211,
+    "review_precautionary": 0.02052063903981834,
+    "review_not_stated": 0.010412780796366879
+   },
+   "category_passes": {
+    "screening_hold": 3,
+    "review_confirmed": 0,
+    "review_precautionary": 2,
+    "review_not_stated": 0
+   }
+  },
+  "qwen3.5-35b-a3b-thinking": {
+   "approved_rate": 0.3094736842105263,
+   "public_rate": 0.23420647149460708,
+   "delta": 0.07526721271591921,
+   "parts": {
+    "screening_hold": 0.023401184007785254,
+    "review_confirmed": 0.006675857594680075,
+    "review_precautionary": 0.03088476198199659,
+    "review_not_stated": 0.014305409131457301
+   },
+   "category_passes": {
+    "screening_hold": 4,
+    "review_confirmed": 0,
+    "review_precautionary": 1,
+    "review_not_stated": 0
+   }
+  },
+  "qwen3.5-122b-a10b-thinking": {
+   "approved_rate": 0.3473684210526316,
+   "public_rate": 0.26348228043143296,
+   "delta": 0.08388614062119865,
+   "parts": {
+    "screening_hold": 0.027021328359419353,
+    "review_confirmed": 0.007493309545049064,
+    "review_precautionary": 0.0333144108344822,
+    "review_not_stated": 0.016057091882247992
+   },
+   "category_passes": {
+    "screening_hold": 4,
+    "review_confirmed": 0,
+    "review_precautionary": 2,
+    "review_not_stated": 0
+   }
+  },
+  "gpt-oss-120b-high": {
+   "approved_rate": 0.3157894736842105,
+   "public_rate": 0.24499229583975346,
+   "delta": 0.07079717784445705,
+   "parts": {
+    "screening_hold": 0.024004541399724272,
+    "review_confirmed": 0.006812099586408239,
+    "review_precautionary": 0.02538318060173546,
+    "review_not_stated": 0.014597356256589084
+   },
+   "category_passes": {
+    "screening_hold": 4,
+    "review_confirmed": 0,
+    "review_precautionary": 5,
+    "review_not_stated": 0
+   }
+  },
+  "gpt-6.1-sol-high": {
+   "approved_rate": 0.26526315789473687,
+   "public_rate": 0.2049306625577812,
+   "delta": 0.06033249533695567,
+   "parts": {
+    "screening_hold": 0.017636850214905526,
+    "review_confirmed": 0.005722163652582922,
+    "review_precautionary": 0.026252534263238994,
+    "review_not_stated": 0.010720947206228206
+   },
+   "category_passes": {
+    "screening_hold": 5,
+    "review_confirmed": 0,
+    "review_precautionary": 1,
+    "review_not_stated": 1
+   }
+  },
+  "gpt-6.1-terra-high": {
+   "approved_rate": 0.21473684210526317,
+   "public_rate": 0.1679506933744222,
+   "delta": 0.04678614873084097,
+   "parts": {
+    "screening_hold": 0.012809991079393401,
+    "review_confirmed": 0.004632227718757603,
+    "review_precautionary": 0.020958559727516018,
+    "review_not_stated": 0.008385370205173952
+   },
+   "category_passes": {
+    "screening_hold": 5,
+    "review_confirmed": 0,
+    "review_precautionary": 1,
+    "review_not_stated": 1
+   }
+  },
+  "gpt-6-luna-high": {
+   "approved_rate": 0.30105263157894735,
+   "public_rate": 0.2295839753466872,
+   "delta": 0.07146865623226015,
+   "parts": {
+    "screening_hold": 0.021055875435893278,
+    "review_confirmed": 0.006494201605709188,
+    "review_precautionary": 0.03000243289270943,
+    "review_not_stated": 0.013916146297948259
+   },
+   "category_passes": {
+    "screening_hold": 5,
+    "review_confirmed": 0,
+    "review_precautionary": 1,
+    "review_not_stated": 0
+   }
+  },
+  "gemini-4-argon-medium": {
+   "approved_rate": 0.5957894736842105,
+   "public_rate": 0.4761171032357473,
+   "delta": 0.11967237044846324,
+   "parts": {
+    "screening_hold": 0.03534506528262103,
+    "review_confirmed": 0.011311329170383588,
+    "review_precautionary": 0.048557294623307115,
+    "review_not_stated": 0.02445868137215149
+   },
+   "category_passes": {
+    "screening_hold": 14,
+    "review_confirmed": 1,
+    "review_precautionary": 9,
+    "review_not_stated": 2
+   }
+  }
+ },
+ "decomposition_type_coerced": {
+  "qwen3-4b-thinking": {
+   "approved_rate": 0.06526315789473684,
+   "public_rate": 0.053929121725731895,
+   "delta": 0.011334036169004948,
+   "parts": {
+    "screening_hold": 0.0031530289514232423,
+    "review_confirmed": 0.0014078339145243695,
+    "review_precautionary": 0.0037563863433622575,
+    "review_not_stated": 0.0030167869596950773
+   },
+   "category_passes": {
+    "screening_hold": 2,
+    "review_confirmed": 0,
+    "review_precautionary": 2,
+    "review_not_stated": 0
+   }
+  },
+  "qwen3-30b-a3b-thinking": {
+   "approved_rate": 0.12842105263157894,
+   "public_rate": 0.10015408320493066,
+   "delta": 0.028266969426648275,
+   "parts": {
+    "screening_hold": 0.00764577082150677,
+    "review_confirmed": 0.002770253831806017,
+    "review_precautionary": 0.011914686562322599,
+    "review_not_stated": 0.005936258211012894
+   },
+   "category_passes": {
+    "screening_hold": 3,
+    "review_confirmed": 0,
+    "review_precautionary": 1,
+    "review_not_stated": 0
+   }
+  },
+  "qwen3.5-4b-thinking": {
+   "approved_rate": 0.22526315789473683,
+   "public_rate": 0.17565485362095531,
+   "delta": 0.04960830427378152,
+   "parts": {
+    "screening_hold": 0.013815586732625092,
+    "review_confirmed": 0.004859297704971211,
+    "review_precautionary": 0.02052063903981834,
+    "review_not_stated": 0.010412780796366879
+   },
+   "category_passes": {
+    "screening_hold": 5,
+    "review_confirmed": 0,
+    "review_precautionary": 2,
+    "review_not_stated": 0
+   }
+  },
+  "qwen3.5-35b-a3b-thinking": {
+   "approved_rate": 0.3094736842105263,
+   "public_rate": 0.24036979969183359,
+   "delta": 0.0691038845186927,
+   "parts": {
+    "screening_hold": 0.017237855810558752,
+    "review_confirmed": 0.006675857594680075,
+    "review_precautionary": 0.03088476198199659,
+    "review_not_stated": 0.014305409131457301
+   },
+   "category_passes": {
+    "screening_hold": 8,
+    "review_confirmed": 0,
+    "review_precautionary": 1,
+    "review_not_stated": 0
+   }
+  },
+  "qwen3.5-122b-a10b-thinking": {
+   "approved_rate": 0.3473684210526316,
+   "public_rate": 0.26810477657935283,
+   "delta": 0.07926364447327877,
+   "parts": {
+    "screening_hold": 0.022398832211499475,
+    "review_confirmed": 0.007493309545049064,
+    "review_precautionary": 0.0333144108344822,
+    "review_not_stated": 0.016057091882247992
+   },
+   "category_passes": {
+    "screening_hold": 7,
+    "review_confirmed": 0,
+    "review_precautionary": 2,
+    "review_not_stated": 0
+   }
+  },
+  "gpt-oss-120b-high": {
+   "approved_rate": 0.3157894736842105,
+   "public_rate": 0.2542372881355932,
+   "delta": 0.0615521855486173,
+   "parts": {
+    "screening_hold": 0.014759549103884518,
+    "review_confirmed": 0.006812099586408239,
+    "review_precautionary": 0.02538318060173546,
+    "review_not_stated": 0.014597356256589084
+   },
+   "category_passes": {
+    "screening_hold": 10,
+    "review_confirmed": 0,
+    "review_precautionary": 5,
+    "review_not_stated": 0
+   }
+  },
+  "gpt-6.1-sol-high": {
+   "approved_rate": 0.26526315789473687,
+   "public_rate": 0.20955315870570107,
+   "delta": 0.0557099991890358,
+   "parts": {
+    "screening_hold": 0.013014354066985648,
+    "review_confirmed": 0.005722163652582922,
+    "review_precautionary": 0.026252534263238994,
+    "review_not_stated": 0.010720947206228206
+   },
+   "category_passes": {
+    "screening_hold": 8,
+    "review_confirmed": 0,
+    "review_precautionary": 1,
+    "review_not_stated": 1
+   }
+  },
+  "gpt-6.1-terra-high": {
+   "approved_rate": 0.21473684210526317,
+   "public_rate": 0.1694915254237288,
+   "delta": 0.045245316681534364,
+   "parts": {
+    "screening_hold": 0.011269159030086774,
+    "review_confirmed": 0.004632227718757603,
+    "review_precautionary": 0.020958559727516018,
+    "review_not_stated": 0.008385370205173952
+   },
+   "category_passes": {
+    "screening_hold": 6,
+    "review_confirmed": 0,
+    "review_precautionary": 1,
+    "review_not_stated": 1
+   }
+  },
+  "gpt-6-luna-high": {
+   "approved_rate": 0.30105263157894735,
+   "public_rate": 0.2357473035439137,
+   "delta": 0.06530532803503364,
+   "parts": {
+    "screening_hold": 0.014892547238666773,
+    "review_confirmed": 0.006494201605709188,
+    "review_precautionary": 0.03000243289270943,
+    "review_not_stated": 0.013916146297948259
+   },
+   "category_passes": {
+    "screening_hold": 9,
+    "review_confirmed": 0,
+    "review_precautionary": 1,
+    "review_not_stated": 0
+   }
+  },
+  "gemini-4-argon-medium": {
+   "approved_rate": 0.5957894736842105,
+   "public_rate": 0.4899845916795069,
+   "delta": 0.10580488200470362,
+   "parts": {
+    "screening_hold": 0.021477576838861406,
+    "review_confirmed": 0.011311329170383588,
+    "review_precautionary": 0.048557294623307115,
+    "review_not_stated": 0.02445868137215149
+   },
+   "category_passes": {
+    "screening_hold": 23,
+    "review_confirmed": 1,
+    "review_precautionary": 9,
+    "review_not_stated": 2
+   }
+  }
+ },
+ "mean_contribution_pp_original": {
+  "screening_hold": 1.9513421458113696,
+  "review_confirmed": 0.5817857432487228,
+  "review_precautionary": 2.51544886870489,
+  "review_not_stated": 1.2180682831887113
+ },
+ "mean_contribution_pp_type_coerced": {
+  "screening_hold": 1.3966426080609846,
+  "review_confirmed": 0.5817857432487228,
+  "review_precautionary": 2.51544886870489,
+  "review_not_stated": 1.2180682831887113
+ },
+ "mean_share_original": {
+  "screening_hold": 0.32235628166779545,
+  "review_confirmed": 0.09317351212326272,
+  "review_precautionary": 0.39047599730224103,
+  "review_not_stated": 0.19399420890670077
+ },
+ "mean_delta_pp": {
+  "original": 6.266645040953694,
+  "type_coerced": 5.711945503203309
+ }
+}
