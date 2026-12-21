@@ -66,7 +66,7 @@ J.-c. Chao, W. Moe, and A. S. Khaing, “Testing the Test Oracles of Enterprise 
 
 ### Reproducibility artifact
 
-J.-c. Chao, W. Moe, and A. S. Khaing, “Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym,” data and reproduction code, version 1.0.0, GitHub. [Repository](https://github.com/xCaWO4x/oracle-audit-artifact) · [Citation metadata](CITATION.cff)
+J. Chao, W. Moe, and A. S. Khaing, “Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym,” data and reproduction code, version 1.0.0, GitHub. [Repository](https://github.com/xCaWO4x/oracle-audit-artifact) · [Citation metadata](CITATION.cff)
 
 ## License
 
