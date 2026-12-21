@@ -51,7 +51,7 @@ If you use the audit results, please cite the paper. If you use the tables or re
 
 ### Paper
 
-J.-c. Chao, W. Moe, and A. S. Khaing, “Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym,” accepted for presentation at the [International Workshop on Infrastructure for Trustworthy Software Agents (AGENTVERIFY 2027)](https://agentverify2027.github.io/), co-located with ICSE 2027, Dublin, Ireland, Apr. 2027.
+J. Chao, W. Moe, and A. S. Khaing, “Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym,” accepted for presentation at the [International Workshop on Infrastructure for Trustworthy Software Agents (AGENTVERIFY 2027)](https://agentverify2027.github.io/), co-located with ICSE 2027, Dublin, Ireland, Apr. 2027.
 
 ```bibtex
 @inproceedings{chao2027testing,
