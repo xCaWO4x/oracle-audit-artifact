@@ -10,7 +10,8 @@
   "tasks_with_positive_assertion_true_at_seed": 101,
   "positive_assertions_true_at_seed": 167,
   "tasks_with_negative_guard": 107,
-  "tasks_with_lower_bound_assertion": 54
+  "tasks_with_lower_bound_assertion": 50,
+  "tasks_with_nonzero_count_without_zero_guard": 490
  },
  "approved": {
   "tasks": 475,
@@ -23,7 +24,8 @@
   "tasks_with_positive_assertion_true_at_seed": 63,
   "positive_assertions_true_at_seed": 105,
   "tasks_with_negative_guard": 74,
-  "tasks_with_lower_bound_assertion": 33
+  "tasks_with_lower_bound_assertion": 29,
+  "tasks_with_nonzero_count_without_zero_guard": 358
  },
  "assertion_census": {
   "count_equals_positive": 2776,

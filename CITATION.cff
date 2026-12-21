@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this artifact and the accompanying AGENTVERIFY 2027 paper."
+title: "Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym"
+type: dataset
+authors:
+  - family-names: Chao
+    given-names: Jhih-ci
+    affiliation: DataSea
+  - family-names: Moe
+    given-names: Win
+    affiliation: DataSea
+  - family-names: Khaing
+    given-names: Aung San
+    affiliation: University of California, San Diego
+version: 1.0.0
+repository-code: "https://github.com/xCaWO4x/oracle-audit-artifact"
+license:
+  - CC-BY-4.0
+  - Apache-2.0

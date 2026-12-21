@@ -59,6 +59,21 @@ def main():
               'review_or_unresolved': {t for t in ids if disp[t]['status'] in ('review_excluded', 'unresolved')},
               'public': set(ids)}
     for g, s in groups.items(): print(f'  {g:24s}', summarize(s))
+    # Sensitivity analysis in Section VI. Keep every SQL verdict fixed.
+    extra = {t for t in groups['review_or_unresolved']
+             if disp[t]['confidence'] in ('precautionary', 'unspecified')}
+    expanded = approved | extra
+    check('added tasks', len(extra), 98)
+    check('expanded passes', summarize(expanded)[1], 1344)
+
+    def ranking(tasks):
+        return sorted(FULL, key=lambda model: sum(P[model][t] for t in tasks), reverse=True)
+
+    check('expanded task ranking', ranking(expanded), ranking(approved))
+    for label, cohort in [('retained', approved), ('expanded', expanded)]:
+        n, passes, attempts, _ = summarize(cohort)
+        print(f'{label} sensitivity: {n} tasks, {passes}/{attempts} passes ({100*passes/attempts:.2f}%)')
+
     for key, col in [('reason', 'reason'), ('confidence', 'confidence')]:
         for v in sorted({disp[t][col] for t in groups['review_or_unresolved']}):
             print(f'  {key}={v or "unspecified":20s}', summarize({t for t in groups['review_or_unresolved'] if disp[t][col] == v}))
